@@ -1,0 +1,23 @@
+{
+  "checkedAt": "2026-12-20T21:44:48Z",
+  "dashboardThrough": "2026 Q3",
+  "latestCommonPeriod": "2026-09-30",
+  "status": "current",
+  "banks": {
+    "JPM": {
+      "form": "10-Q",
+      "period": "2026-09-30",
+      "filed": "2026-11-03",
+      "accession": "0001628280-26-069523",
+      "url": "https://www.sec.gov/Archives/edgar/data/19617/000162828026069523/0001628280-26-069523-index.htm"
+    },
+    "BAC": {
+      "form": "10-Q",
+      "period": "2026-09-30",
+      "filed": "2026-10-30",
+      "accession": "0000070858-26-000548",
+      "url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000548/0000070858-26-000548-index.htm"
+    }
+  },
+  "message": "Checked SEC EDGAR: no newer 10-Q or 10-K than 2026 Q3 for both banks."
+}
