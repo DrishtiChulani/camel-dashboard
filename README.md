@@ -37,6 +37,25 @@ securities — are not consistently tagged in SEC XBRL data, so those need a per
 read the filing. The automation exists so that a stale dashboard gets noticed instead
 of quietly going out of date.
 
+## Research basis
+
+The site includes a short section naming the studies that shaped how it is built,
+each with what it contributes: what public data can show, why peer comparison helps,
+and which disclosures deserve a second look.
+
+- Cole & Gunther, "A CAMEL Rating's Shelf Life," Federal Reserve Bank of Dallas, 1995
+- Flannery, "Using Market Information in Prudential Bank Supervision," *Journal of
+  Money, Credit and Banking*, 1998
+- De Franco, Kothari & Verdi, "The Benefits of Financial Statement Comparability,"
+  *Journal of Accounting Research*, 2011
+- Bushman & Williams, "Accounting Discretion, Loan Loss Provisioning, and Discipline
+  of Banks' Risk-Taking," *Journal of Accounting and Economics*, 2012
+- Drechsler, Savov & Schnabl, "The Deposits Channel of Monetary Policy," *Quarterly
+  Journal of Economics*, 2017
+- Blankespoor, de Haan & Marinovic, "Disclosure Processing Costs, Investors'
+  Information Choice, and Equity Market Outcomes," *Journal of Accounting and
+  Economics*, 2020
+
 ## Run locally
 
 ```bash
