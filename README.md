@@ -74,3 +74,5 @@ python3 scripts/check_filings.py
 Figures are drawn from JPMorgan Chase and Bank of America 10-Q and 10-K filings, their
 quarterly earnings releases and supplements, and Federal Reserve regulatory releases.
 Each news item and each ratio on the site links to its source.
+
+### Draft copy! Will need to be validated!
